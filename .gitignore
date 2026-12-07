@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# 原始数据不入库（体积大、需自行下载）
+*.xlsx
+*.xls
+data/raw/
+data/processed/
+*.parquet
+
+# v1 早期 notebook（已被 00/04/05/06 流水线取代，本地保留不入库）
+retail-customer-churn-analysis*.ipynb
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
